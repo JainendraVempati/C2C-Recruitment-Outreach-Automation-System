@@ -1,0 +1,24 @@
+
+[
+    {
+        "author": "John Smith",
+        "text": "We are hiring Java Developers on C2C basis. US-based opportunity. Interested candidates can contact john@example.com.",
+        "location": "Dallas, Texas, USA",
+        "posted_at": "2026-12-17T10:00:00+05:30",
+        "url": "https://www.linkedin.com/feed/"
+    },
+    {
+        "author": "Sarah Johnson",
+        "text": "Looking for Python Developers for a W2 full-time opportunity in California. Contact sarah@example.com.",
+        "location": "California, USA",
+        "posted_at": "2026-12-17T12:00:00+05:30",
+        "url": "https://www.linkedin.com/feed/"
+    },
+    {
+        "author": "David Wilson",
+        "text": "Java Developer opportunity available in Hyderabad, India.",
+        "location": "Hyderabad, India",
+        "posted_at": "2026-12-17T13:00:00+05:30",
+        "url": "https://www.linkedin.com/feed/"
+    }
+]

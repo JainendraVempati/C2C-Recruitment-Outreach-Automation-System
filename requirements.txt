@@ -1,0 +1,14 @@
+
+pandas
+python-dotenv
+requests
+playwright
+beautifulsoup4
+google-generativeai
+python-docx
+pypdf
+pdf2docx
+docx2pdf
+email-validator
+pytest
+plotly
