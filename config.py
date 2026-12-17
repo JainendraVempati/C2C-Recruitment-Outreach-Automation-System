@@ -72,3 +72,32 @@ US_LOCATIONS = [
     "Massachusetts",
     "Georgia"
 ]
+
+
+
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "")
+
+
+
+
+
+
+
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+GMAIL_ADDRESS = os.getenv("GMAIL_ADDRESS", "")
+GMAIL_APP_PASSWORD = os.getenv("GMAIL_APP_PASSWORD", "")
+
+TEST_MODE = os.getenv("TEST_MODE", "true").lower() == "true"
+TEST_EMAIL = os.getenv("TEST_EMAIL", "")
+
+DATABASE_PATH = BASE_DIR / "recruiters.db"

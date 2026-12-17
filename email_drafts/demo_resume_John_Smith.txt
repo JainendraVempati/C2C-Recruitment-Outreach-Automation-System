@@ -1,0 +1,12 @@
+To: jainendravempati@gmail.com
+Subject: Candidate Introduction: Java Developer - Dallas, USA
+
+Dear John Smith,
+
+I am writing to introduce Jainendra Vempati for the Java Developer position in Dallas, USA. 
+
+Jainendra is a B.Tech Artificial Intelligence and Machine Learning student with foundational programming knowledge in Java, Python, JavaScript, and SQL. His technical background includes building backend services, REST APIs, and database-backed systems utilizing MongoDB and Git for version control. 
+
+Would you be interested in reviewing Jainendra's resume for this opportunity?
+
+Best regards
